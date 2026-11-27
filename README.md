@@ -13,7 +13,12 @@
 </p>
 
 > 🔒 Source code bersifat **private**. Repo ini adalah etalase project: deskripsi, fitur, dan tangkapan layar.
-> 🔜 Demo yang bisa dicoba langsung di browser sedang disiapkan.
+
+<p align="center">
+  <a href="https://kmpery-id.github.io/stok-opname-pwa/"><img src="https://img.shields.io/badge/▶_Coba_Demo-Langsung_di_Browser-2ea44f?style=for-the-badge" alt="Coba Demo"></a>
+</p>
+
+> 💡 **Demo berjalan sepenuhnya di browser**: logika backend asli dijalankan dengan SQLite (WebAssembly), tanpa server. Data contoh tersimpan di browser Anda dan bisa dikembalikan lewat tombol *Reset data*. Tidak perlu login.
 
 ![Dashboard](screenshots/dashboard.png)
 
