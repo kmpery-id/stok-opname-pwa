@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="SO">
+  <rect width="512" height="512" fill="#E9F0F5"/>
+  <rect x="48" y="48" width="416" height="416" fill="#17272E"/>
+  <rect x="48" y="48" width="416" height="72" fill="#356B8A"/>
+  <text x="256" y="334" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="174" font-weight="700" text-anchor="middle">SO</text>
+</svg>

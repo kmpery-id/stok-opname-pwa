@@ -1,0 +1,1 @@
+const r=/^\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}$/,n="Asia/Makassar";function a(t){if(!t)return"-";const i=r.test(t)?`${t.replace(" ","T")}Z`:t,e=new Date(i);return Number.isNaN(e.getTime())?t:new Intl.DateTimeFormat("id-ID",{day:"2-digit",month:"2-digit",year:"numeric",hour:"2-digit",minute:"2-digit",hour12:!1,timeZone:n}).format(e)}export{a as f};
